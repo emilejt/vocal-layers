@@ -1,0 +1,31 @@
+{
+  "run": "medleyvox_v1_v0",
+  "dataset_version": "medleyvox_v1",
+  "frozen_on": "2026-11-23",
+  "git_commit_at_freeze": "caa7807",
+  "uncommitted_changes_at_freeze": false,
+  "results_written_on": "2026-11-22T02:42",
+  "source": "outputs/baselines/medleyvox_v1_v0",
+  "files": [
+    "results.md",
+    "metrics_loso_per_song.csv",
+    "metrics_overall.csv",
+    "metrics_test_per_pan_mode.csv",
+    "metrics_test_per_song.csv",
+    "confusion4_test_hand_stereo.csv",
+    "confusion4_test_wavlm_stereo.csv",
+    "timelines/chorus__Meaxic_TakeAStep__duet-seg6__RAW_07_01__chorus.png",
+    "timelines/chorus__PeterMatthewBauer_YouAlwaysLookForSomeoneLost__duet-seg3__RA.png",
+    "timelines/double_artificial__Cayetana_MissThing__unison-seg6__RAW_05_02__double_artificia.png",
+    "timelines/double_artificial__Meaxic_TakeAStep__duet-seg21__RAW_04_01__double_artificial.png",
+    "timelines/double_real__Cayetana_MissThing__unison-seg3__RAW_05_02+RAW_05_03__double.png",
+    "timelines/double_real__Torres_NewSkin__unison-seg1__RAW_02_01+RAW_03_01__double_rea.png",
+    "timelines/single__Torres_NewSkin__unison-seg3__RAW_02_01__single.png",
+    "predictions_test_wavlm.csv",
+    "predictions_test_wavlm_stereo.csv",
+    "dataset_settings.json",
+    "previews_checklist.csv"
+  ],
+  "note": "Produced on 2026-11-22 before the project was a git repo; the generator and detectors changed afterwards, and the v0 audio and features were deleted on 2026-11-23, so this run cannot be reproduced. git_commit_at_freeze is only the commit at which it was copied here. previews_checklist.csv holds the listening verdicts of the v0 previews. Write-up: docs/v0_report.md.",
+  "edited_after_freeze": "2026-11-29: absolute local 'source' path made relative. Result files unchanged."
+}

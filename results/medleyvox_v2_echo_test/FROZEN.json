@@ -1,0 +1,15 @@
+{
+  "run": "medleyvox_v2_echo_test",
+  "dataset_version": "medleyvox_v2",
+  "frozen_on": "2026-11-30",
+  "git_commit_at_freeze": "89e32cd",
+  "uncommitted_changes_at_freeze": true,
+  "results_written_on": "2026-11-30T17:52",
+  "source": "outputs/baselines/medleyvox_v2_echo_test",
+  "files": [
+    "echo_test.md",
+    "echo_test.csv",
+    "echo_test_summary.csv",
+    "dataset_settings.json"
+  ]
+}

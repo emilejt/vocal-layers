@@ -1,0 +1,20 @@
+# Environments
+.venv/
+__pycache__/
+*.pyc
+
+# Data and outputs (never commit audio datasets)
+data/
+outputs/
+separated/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local paths (each machine has its own)
+configs/paths.yaml
+
+# External code and separate tool environments (DiffVox, separators)
+external/

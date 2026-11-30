@@ -1,0 +1,27 @@
+{
+  "run": "medleyvox_v2_scene_C_fader",
+  "dataset_version": "medleyvox_v2",
+  "frozen_on": "2026-11-29",
+  "git_commit_at_freeze": "463929c",
+  "uncommitted_changes_at_freeze": false,
+  "results_written_on": "2026-11-28T02:33",
+  "source": "outputs/baselines/medleyvox_v2_scene_C_fader",
+  "files": [
+    "results.md",
+    "metrics_l1.csv",
+    "metrics_l1_level_test.csv",
+    "metrics_l1_pan_mode_test.csv",
+    "metrics_l2.csv",
+    "metrics_loso.csv",
+    "metrics_single_fa_vs_leak_test.csv",
+    "timelines/double_artificial_pitchshift__Cayetana_MissThing__unison-seg2__RAW_05_02__double_arti.png",
+    "timelines/double_artificial_pitchshift__Cayetana_MissThing__unison-seg3__RAW_05_02__double_arti.png",
+    "timelines/double_artificial_tape__Cayetana_MissThing__unison-seg2__RAW_05_02__double_arti.png",
+    "timelines/double_artificial_tape__Cayetana_MissThing__unison-seg4__RAW_05_02__double_arti.png",
+    "timelines/double_real_real__Cayetana_MissThing__unison-seg2__RAW_05_02+RAW_05_03__d.png",
+    "timelines/double_real_real__Cayetana_MissThing__unison-seg3__RAW_05_02+RAW_05_03__d.png",
+    "predictions_test_wavlm.csv",
+    "dataset_settings.json"
+  ],
+  "edited_after_freeze": "2026-11-29: absolute local 'source' path made relative; previews_checklist.csv removed (identical copy of medleyvox_v2_ladder/previews_checklist.csv). Result files unchanged."
+}

@@ -1,0 +1,15 @@
+run,train_rung,frozen_val_macro,frozen_C,wavlm_layer,val_macro,C,match
+medleyvox_v2_scene_B,B,0.76,0.01,3,0.76,0.01,True
+medleyvox_v2_scene_B_fader,B_fader,0.743,0.001,3,0.743,0.001,True
+medleyvox_v2_scene_B_fader_trainedA,A,0.778,0.001,3,0.778,0.001,True
+medleyvox_v2_scene_B_trainedA,A,0.778,0.001,3,0.778,0.001,True
+medleyvox_v2_scene_C,C,0.643,0.001,9,0.643,0.001,True
+medleyvox_v2_scene_C_fader,C_fader,0.627,0.001,9,0.627,0.001,True
+medleyvox_v2_scene_C_fader_trainedA,A,0.778,0.001,3,0.778,0.001,True
+medleyvox_v2_scene_C_trainedA,A,0.778,0.001,3,0.778,0.001,True
+medleyvox_v2_scene_D_htdemucs,D_htdemucs,0.726,0.001,3,0.726,0.001,True
+medleyvox_v2_scene_D_htdemucs_trainedA,A,0.778,0.001,3,0.778,0.001,True
+medleyvox_v2_scene_D_melroformer,D_melroformer,0.762,0.001,6,0.762,0.001,True
+medleyvox_v2_scene_D_melroformer_fader,D_melroformer_fader,0.735,0.001,6,0.735,0.001,True
+medleyvox_v2_scene_D_melroformer_trainedA,A,0.778,0.001,3,0.778,0.001,True
+medleyvox_v2_v1,A,0.778,0.001,3,0.778,0.001,True

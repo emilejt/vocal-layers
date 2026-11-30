@@ -1,0 +1,17 @@
+{
+  "run": "medleyvox_v2_level_shift",
+  "dataset_version": "medleyvox_v2",
+  "frozen_on": "2026-11-29",
+  "git_commit_at_freeze": "463929c",
+  "uncommitted_changes_at_freeze": false,
+  "results_written_on": "2026-11-29T00:31",
+  "source": "outputs/baselines/medleyvox_v2_level_shift",
+  "files": [
+    "level_shift.md",
+    "level_shift.csv",
+    "level_bins.csv",
+    "compressor_lift.csv",
+    "dataset_settings.json"
+  ],
+  "edited_after_freeze": "2026-11-29: absolute local 'source' path made relative; previews_checklist.csv removed (identical copy of medleyvox_v2_ladder/previews_checklist.csv). Result files unchanged."
+}

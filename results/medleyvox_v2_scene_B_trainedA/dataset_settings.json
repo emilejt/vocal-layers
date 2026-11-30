@@ -1,0 +1,94 @@
+{
+  "version": "medleyvox_v2",
+  "seed": 0,
+  "adt_range": {
+    "delay_ms": [
+      18.0,
+      45.0
+    ],
+    "cents_abs": [
+      3.0,
+      18.0
+    ],
+    "drift_ms": [
+      0.0,
+      2.0
+    ]
+  },
+  "tape_range": {
+    "delay_ms": [
+      20.0,
+      40.0
+    ],
+    "mod_ms": [
+      1.5,
+      4.0
+    ],
+    "mod_period_s": [
+      0.8,
+      2.5
+    ],
+    "lowpass_hz": [
+      7000.0,
+      12000.0
+    ]
+  },
+  "adt_drift_period_s": 4.0,
+  "max_spread_cents": 20.0,
+  "double_level_db": [
+    -12.0,
+    0.0
+  ],
+  "double_quiet_db": [
+    -18.0,
+    -12.0
+  ],
+  "p_quiet": 0.2,
+  "chorus_range": {
+    "rate_hz": [
+      0.25,
+      1.2
+    ],
+    "depth": [
+      0.1,
+      0.35
+    ],
+    "centre_delay_ms": [
+      7.0,
+      20.0
+    ],
+    "feedback": [
+      0.0,
+      0.3
+    ],
+    "level_db": [
+      -8.0,
+      -2.5
+    ]
+  },
+  "chorus_borderline": {
+    "rate_hz": [
+      1.2,
+      1.6
+    ],
+    "depth": [
+      0.35,
+      0.45
+    ],
+    "level_db": [
+      -2.5,
+      -1.5
+    ]
+  },
+  "p_chorus_borderline": 0.2,
+  "p_pair": 0.25,
+  "tape_share": 0.3333333333333333,
+  "min_switch_gap_s": 0.2,
+  "min_stretch_s": 1.0,
+  "fade_s": 0.02,
+  "p_all_on": 0.2,
+  "target_active_db": -20.0,
+  "pitch_tracker": "torchcrepe tiny",
+  "unison_tol_cents": 150,
+  "octave_tol_cents": 150
+}

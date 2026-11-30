@@ -1,0 +1,19 @@
+{
+  "run": "medleyvox_v2_ladder",
+  "dataset_version": "medleyvox_v2",
+  "frozen_on": "2026-11-27",
+  "git_commit_at_freeze": "8110937",
+  "uncommitted_changes_at_freeze": false,
+  "results_written_on": "2026-11-27T04:48",
+  "source": "outputs/baselines/medleyvox_v2_ladder",
+  "files": [
+    "ladder.md",
+    "ladder_level.csv",
+    "ladder_loso.csv",
+    "dataset_settings.json",
+    "scene_table.csv",
+    "moisesdb_accomp.csv",
+    "previews_checklist.csv"
+  ],
+  "edited_after_freeze": "2026-11-29: absolute local 'source' path made relative. Result files unchanged."
+}

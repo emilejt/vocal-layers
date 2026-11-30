@@ -1,0 +1,30 @@
+# Copy this file to configs/paths.yaml and edit the paths for your machine.
+# configs/paths.yaml is gitignored, so your local paths never end up on GitHub.
+
+# Folder that CONTAINS the "moisesdb_v0.1" folder (not the moisesdb_v0.1 folder itself).
+# Windows example: "C:/Users/you/datasets/moisesdb"
+moisesdb_root: "/path/to/moisesdb"
+
+# Name of the provider folder inside moisesdb_root.
+moisesdb_provider: "moisesdb_v0.1"
+
+# Where generated files go (relative to the project root is fine).
+data_dir: "data"
+outputs_dir: "outputs"
+
+# Cambridge-MT ('Mixing Secrets' library): one sub-folder per multitrack, downloaded by hand from
+# https://cambridge-mt.com/ms/mtk/ (read by scripts/1_data/build_manifest_cambridge.py). Keep it outside the repo.
+cambridge_root: "/path/to/cambridge-mt"
+
+# MedleyVox (Zenodo record 7984549): the folder that contains duet/, rest/ and unison/.
+medleyvox_root: "/path/to/MedleyVox"
+
+# Generated training/eval audio (scripts/2_generate/generate_medleyvox.py). Keep it outside the repo, next to the datasets.
+generated_root: "/path/to/datasets/generated"
+
+# MixParams vocal tracks (huggingface.co/datasets/mclemcrew/MixParams, rows with track_instrument_type == VOCALS),
+# read by scripts/1_data/analyse_mixparams.py.
+mixparams_csv: "/path/to/datasets/MixParams/mixparams_vocals.csv"
+
+# Kaggle account for the GPU separation job (scripts/3_scene/kaggle_separate.py); the API token lives in ~/.kaggle/access_token
+kaggle_user: "your-kaggle-username"
